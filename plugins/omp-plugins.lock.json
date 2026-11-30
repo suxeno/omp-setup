@@ -1,10 +1,5 @@
 {
   "plugins": {
-    "pi-mcp-adapter": {
-      "version": "5.3.2",
-      "enabledFeatures": null,
-      "enabled": true
-    },
     "@dietrichgebert/ponytail": {
       "version": "5.3.3",
       "enabledFeatures": null,

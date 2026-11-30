@@ -1,6 +1,6 @@
 setupVersion: 3
 modelRoles:
-  default: openai-codex/gpt-6.1-terra:medium
+  default: openai-codex/gpt-6-luna:max
   slow: openai-codex/gpt-6.1-sol:high
   vision: openai-codex/gpt-6-luna:medium
   plan: openai-codex/gpt-6.2-sol:high
@@ -34,6 +34,9 @@ secrets:
   enabled: true
 task:
   eager: preferred
+  disabledAgents: []
+  agentModelOverrides:
+    reviewer: openai-codex/gpt-6.1-terra
 computer:
   enabled: true
 github:
@@ -44,7 +47,8 @@ codexResets:
   autoRedeem5h: "yes"
   autoRedeemWeekly: "yes"
 disabledProviders: []
-disabledExtensions: []
+disabledExtensions:
+  - extension-module:zen-free-tier-headers
 browser:
   headless: false
 steeringMode: one-at-a-time
