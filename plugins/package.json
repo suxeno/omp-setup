@@ -2,6 +2,6 @@
   "name": "omp-plugins",
   "private": true,
   "dependencies": {
-    "pi-google-workspace": "1.0.1"
+    "humanizer": "https://github.com/blader/humanizer"
   }
 }

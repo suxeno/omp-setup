@@ -5,8 +5,7 @@
       "enabledFeatures": null,
       "enabled": true
     },
-    "pi-google-workspace": {
-      "version": "1.0.1",
+    "humanizer": {
       "enabledFeatures": null,
       "enabled": true
     }

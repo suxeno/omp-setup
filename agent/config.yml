@@ -1,13 +1,13 @@
 setupVersion: 3
 modelRoles:
   default: openai-codex/gpt-6-luna:max
-  slow: openai-codex/gpt-6.1-sol:high
+  slow: openai-codex/gpt-6.2-sol:high
   vision: openai-codex/gpt-6-luna:medium
   plan: openai-codex/gpt-6.2-sol:high
   commit: openrouter/openrouter/free:medium
   task: openai-codex/gpt-6-luna:medium
   advisor: openai-codex/gpt-6.2-sol:high
-  smol: openai-codex/gpt-6-luna:medium
+  smol: openai-codex/gpt-6-luna:high
   tiny: openrouter/openrouter/free:medium
   memory: openrouter/openrouter/free:high
   judge: opencode-zen/jev-1.13-free
