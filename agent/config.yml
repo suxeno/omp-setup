@@ -31,7 +31,7 @@ autolearn:
 goal:
   enabled: true
 secrets:
-  enabled: true
+  enabled: on
 task:
   eager: preferred
   disabledAgents: []
@@ -71,3 +71,4 @@ statusLine:
 hideThinkingBlock: true
 composer:
   shape: pi
+symbolPreset: nerd
